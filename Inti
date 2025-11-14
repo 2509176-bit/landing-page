@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educación Financiera para Niños</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet           font-family: 'Open Sans', sans-serif;
+        }
+        header {
+            background: linear-gradient(135deg, #4CAF50, #45a049);
+            color: white;
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        .cta-btn {
+            background-color: #FF9800;
+            color: white;
+            font-size: 1.2rem;
+            padding: 0.8rem 1.5rem;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+        .cta-btn:hover {
+            background-color: #e68900;
+            transform: scale(1.05);
+        }
+        .beneficios .icon {
+            font-size: 2rem;
+            color: #4CAF50;
+        }
+        .pasos .step {
+            background-color: #f1f1f1;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #fff;
+        }
+        .step-1 { background-color: #4CAF50; }
+        .step-2 { background-color: #2196F3; }
+        .step-3 { background-color: #FF9800; }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>¡Transforma la educación financiera de tus hijos hoy!</h1>
+    <p>Aprende cómo enseñarles a manejar dinero de forma divertida y práctica, para que construyan un futuro seguro.</p>
+    #registroRegístrate Gratis</a>
+</header>
+
+<!-- Beneficios -->
+<section class="container my-5 beneficios text-center">
+    <h2 class="mb-4">¿Por qué empezar ahora?</h2>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="icon mb-3">💡</div>
+            <p>El 60% de los adultos desearía haber aprendido finanzas desde niños.</p>
+        </div>
+        <div class="col-md-4">
+            <div class="icon mb-3">📱</div>
+            <p>Con nuestro método, tus hijos desarrollan hábitos financieros saludables desde los 10 años.</p>
+        </div>
+        <div class="col-md-4">
+            <div class="icon mb-3">✅</div>
+            <p>¡Todo lo aprendido para padres, fácil y sin tecnicismos!</p>
+        </div>
+    </div>
+</section>
+
+<!-- Pasos -->
+<section class="container my-5 pasos text-center">
+    <h2 class="mb-4">Simple, práctico y efectivo</h2>
+    <div class="row justify-content-center">
+        <div class="col-md-4">
+            <div class="step step-1 mb-3">1</div>
+            <p>Accede a nuestra plataforma con recursos interactivos.</p>
+        </div>
+        <div class="col-md-4">
+            <div class="step step-2 mb-3">2</div>
+            <p>Aprende en familia con juegos y retos financieros.</p>
+        </div>
+        <div class="col-md-4">
+            <div class="step step-3 mb-3">3</div>
+            <p>Aplica lo aprendido en la vida real.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonios -->
+<section class="container my-5 text-center">
+    <h2 class="mb-4">Lo que dicen otros padres</h2>
+    <div class="row">
+        <div class="col-md-6">
+            <blockquote>"Mi hijo ahora entiende el valor del ahorro y está emocionado por sus metas." – María G.</blockquote>
+        </div>
+        <div class="col-md-6">
+            <blockquote>"Nunca pensé que enseñar finanzas podía ser tan divertido." – Carlos R.</blockquote>
+        </div>
+    </div>
+</section>
+
+<!-- Registro -->
+<section id="registro" class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h2 class="text-center mb-4">Regístrate ahora</h2>
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Correo electrónico" required>
+                        </div>
+                        <button type="submit" class="btn btn-success w-100">Comenzar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2025 Educación Financiera Kids. Todos los derechos reservados.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstraps/bootstrap.bundle.min.js</script>
+</body>
+</html>
